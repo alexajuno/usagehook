@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app">usagehook</string>
+  <string name="about">Sends which apps were open and when, their names and times only, to the address you set.</string>
+  <string name="never">Nothing sent yet</string>
+  <string name="sent">Sent %1$s</string>
+  <string name="at">at %1$s</string>
+  <string name="on">on %1$s</string>
+  <string name="no_address">Give it an address to send to.</string>
+  <string name="denied">Usage access is off, so there is nothing to send.</string>
+  <string name="unreachable">The address did not answer %1$s. The next send makes it up.</string>
+  <string name="refused">The address answered %1$d. The next send makes it up.</string>
+  <string name="send">Send now</string>
+  <string name="sending">Sending</string>
+  <string name="allow">Allow usage access</string>
+  <string name="set_up">Set the address</string>
+  <string name="settings">Settings</string>
+  <string name="address">Address</string>
+  <string name="address_hint">https://your-server.example/usage</string>
+  <string name="address_wrong">It has to start with https:// or http:// and name a host.</string>
+  <string name="address_plain">http is not encrypted. Keep it inside your own network.</string>
+  <string name="secret">Secret</string>
+  <string name="secret_hint">Optional, sent as a bearer token</string>
+  <string name="secret_wrong">A secret is plain letters, digits and signs, with no spaces.</string>
+  <string name="device">Name of this phone</string>
+  <string name="every">Send every</string>
+  <string name="minutes">%1$d min</string>
+  <string name="wifi">Only on Wi-Fi</string>
+  <string name="save">Save</string>
+  <string-array name="every">
+    <item>15 min</item>
+    <item>Hour</item>
+    <item>6 hours</item>
+    <item>Day</item>
+  </string-array>
+  <color name="page">#ffffff</color>
+  <color name="text">#1b1b1f</color>
+  <color name="muted">#66666e</color>
+  <color name="accent">#5e69d1</color>
+  <color name="field">#f1f1f4</color>
+  <color name="pressed">#33ffffff</color>
+  <bool name="light">true</bool>
+  <style name="App" parent="@android:style/Theme.DeviceDefault.DayNight">
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:windowActionBar">false</item>
+    <item name="android:windowBackground">@color/page</item>
+    <item name="android:statusBarColor">@color/page</item>
+    <item name="android:navigationBarColor">@color/page</item>
+    <item name="android:windowLightStatusBar">@bool/light</item>
+    <item name="android:windowLightNavigationBar">@bool/light</item>
+    <item name="android:colorAccent">@color/accent</item>
+  </style>
+</resources>
