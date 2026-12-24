@@ -18,7 +18,7 @@ It runs on Android 10 or newer. It has been tried on one phone so far, a Samsung
 3. Press **Allow usage access** and switch usagehook on in the list. If Android calls it a restricted setting, open the app's info page, press the three dots, then **Allow restricted settings**, and try again.
 4. Press **Send now**. The first send holds everything Android still has and can be 1 to 2 MB.
 
-Some phones put quiet apps to sleep. Set usagehook's battery use to **Unrestricted**, and on a Samsung add it to **Never auto sleeping apps**.
+Some phones put quiet apps to sleep. Set usagehook's battery use to **Unrestricted** on its app info page. On a Samsung that is enough: it then no longer shows up under **Never auto sleeping apps**, because it is exempt already.
 
 ### Or set it up with adb
 
